@@ -53,7 +53,6 @@
 <main id="top">
   <section class="portfolio-intro dark" aria-labelledby="portfolioTitle">
     <div class="wrap">
-      <div class="sec-label"><span class="idx">04</span><span class="sq"></span><span class="rule"></span><span>Portfolio</span></div>
       <div class="portfolio-intro-copy">
         <h1 class="portfolio-title" id="portfolioTitle">Selected <em>work.</em></h1>
         <p>Explore all 24 construction management and general contracting projects delivered with care, coordination, and attention to detail.</p>
@@ -64,6 +63,54 @@
   <section class="portfolio-work" aria-label="Portfolio projects">
     <div class="wrap">
       <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ======= LET'S WORK TOGETHER ======= -->
+  <section class="section dark work-together" id="together" aria-labelledby="togetherTitle">
+    <canvas class="together-canvas" id="togetherCanvas" aria-hidden="true"></canvas>
+    <div class="wrap together-in">
+      <p class="together-eyebrow" data-reveal="" style="--d:.08s">Have a project in mind?</p>
+      <h2 class="together-title" id="togetherTitle" aria-label="Let's work together!" data-reveal="" style="--d:.14s">
+        <span class="tw-line" aria-hidden="true">Let's work</span>
+        <span class="tw-line" aria-hidden="true">together!</span>
+      </h2>
+      <p class="together-note" data-reveal="" style="--d:.2s">Tell us what you have in mind. We'll bring the care, coordination, and experience to help move it forward.</p>
+      <form class="together-form" id="togetherForm" action="mailto:kmjerashaj@gmail.com" method="post" enctype="text/plain" data-reveal="" style="--d:.26s">
+        <div class="f-row">
+          <div class="field">
+            <label for="togetherName">Full name</label>
+            <input id="togetherName" name="name" type="text" autocomplete="name" required minlength="2">
+          </div>
+          <div class="field">
+            <label for="togetherEmail">Email</label>
+            <input id="togetherEmail" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="field">
+            <label for="togetherCompany">Company <span style="opacity:.6">— optional</span></label>
+            <input id="togetherCompany" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="togetherType">Project type</label>
+            <select id="togetherType" name="projectType">
+              <option selected>Corporate Office Space</option>
+              <option>Infrastructure</option>
+              <option>Retail</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="togetherMessage">How can we help?</label>
+          <textarea id="togetherMessage" name="message" rows="3" required minlength="6"></textarea>
+        </div>
+        <button class="btn ghost together-cta" type="submit">Send inquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h17M14 5l7 7-7 7"></path></svg>
+        </button>
+        <p class="form-status together-form-status" id="togetherFormStatus" role="status" aria-live="polite">Your email app should open with a draft addressed to <a href="mailto:kmjerashaj@gmail.com">kmjerashaj@gmail.com</a>. Send the draft to complete your inquiry.</p>
+      </form>
     </div>
   </section>
 </main>
@@ -105,5 +152,6 @@
 <script src="assets/js/portfolio-data.js" defer></script>
 <script src="assets/js/page-shell.js" defer></script>
 <script src="assets/js/portfolio.js" defer></script>
+<script src="assets/js/work-together.js" defer></script>
 </body>
 </html>
