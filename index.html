@@ -169,13 +169,18 @@
   </section>
 
   <!-- ======= CONTACT ======= -->
-  <section class="section dark" id="contact" aria-labelledby="conTitle" style="background:var(--ink)">
-    <div class="wrap">
-      <div class="sec-label" data-reveal=""><span class="idx">05</span><span class="sq"></span><span class="rule"></span><span>Contact</span></div>
-      <h2 class="title" id="conTitle" data-reveal="" style="margin-bottom:clamp(2.5rem,5vw,4rem)">Reach out <em>to learn more.</em></h2>
+  <section class="section dark work-together" id="contact" aria-labelledby="conTitle" style="background:var(--ink)">
+    <canvas class="together-canvas" id="togetherCanvas" aria-hidden="true"></canvas>
+    <div class="wrap together-in">
+      <p class="together-eyebrow" data-reveal="" style="--d:.08s">Have a project in mind?</p>
+      <h2 class="together-title" id="conTitle" aria-label="Let's work together!" data-reveal="" style="--d:.14s">
+        <span class="tw-line" aria-hidden="true">Let's work</span>
+        <span class="tw-line" aria-hidden="true">together!</span>
+      </h2>
+      <p class="together-note" data-reveal="" style="--d:.2s">Tell us what you have in mind. We'll bring the care, coordination, and experience to help move it forward.</p>
       <div class="contact-grid">
-        <div data-reveal="">
-          <form id="contactForm" action="mailto:office@crossmanagementcorp.com" method="post" enctype="text/plain">
+        <div data-reveal="" style="--d:.26s">
+          <form class="together-form" id="contactForm" action="mailto:office@crossmanagementcorp.com" method="post" enctype="text/plain">
             <div class="f-row">
               <div class="field" id="fw-name">
                 <label for="f-name">Full name</label>
@@ -208,21 +213,12 @@
               <textarea id="f-msg" name="message" rows="4" required minlength="6"></textarea>
               <span class="msg">A few words, at least</span>
             </div>
-            <button class="btn ghost" type="submit">Reach out
+            <button class="btn ghost together-cta" type="submit">Send inquiry
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h17M14 5l7 7-7 7"></path></svg>
             </button>
           </form>
-          <p id="formStatus" class="form-status" role="status" aria-live="polite">Your email app should open with a draft addressed to <a href="mailto:office@crossmanagementcorp.com">office@crossmanagementcorp.com</a>. Send the draft to complete your inquiry.</p>
+          <p id="formStatus" class="form-status together-form-status" role="status" aria-live="polite">Your email app should open with a draft addressed to <a href="mailto:office@crossmanagementcorp.com">office@crossmanagementcorp.com</a>. Send the draft to complete your inquiry.</p>
         </div>
-        <aside class="c-info" data-reveal="" style="--d:.12s">
-          <div class="c-block"><p class="cl">New York</p><p>100 Park Avenue, 30th Floor<br>New York, NY 10017</p></div>
-          <div class="c-block"><p class="cl">Phone / Fax</p><p><a href="tel:+12129221110">P: 212-922-1110</a><br>F: 212-922-1333</p></div>
-          <div class="c-block"><p class="cl">Email</p><p><a href="mailto:office@crossmanagementcorp.com">office@crossmanagementcorp.com</a></p></div>
-          <div class="c-block"><p class="cl">Chicago · Florida</p><p>2108 W Walnut St – Suite 600, Chicago, IL 60612<br>1110 Brickell Ave #506, Miami, FL 33131</p></div>
-          <div class="c-block"><p class="cl">Follow us</p><p><a class="tlink on-dark" href="https://www.linkedin.com/company/cross-management-corporation/" target="_blank" rel="noopener">LinkedIn
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18L18 6M8 6h10v10"></path></svg>
-          </a></p></div>
-        </aside>
       </div>
     </div>
   </section>
@@ -293,5 +289,6 @@
 <div id="cursor" aria-hidden="true"></div>
 <div id="toasts" aria-live="polite"></div>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/work-together.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const together=document.getElementById('together');
+const together=document.querySelector('.work-together');
 if(!together)return;
 const canvas=document.getElementById('togetherCanvas'),ctx=canvas.getContext('2d');
 if(!ctx)return;
@@ -212,7 +212,7 @@ window.addEventListener('pointerup',stopBurst);
 window.addEventListener('pointercancel',stopBurst);
 window.addEventListener('blur',()=>stopBurst({}));
 const form=document.getElementById('togetherForm');
-form.addEventListener('submit',event=>{
+if(form)form.addEventListener('submit',event=>{
   event.preventDefault();
   const name=document.getElementById('togetherName').value.trim();
   const email=document.getElementById('togetherEmail').value.trim();
